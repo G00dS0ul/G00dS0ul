@@ -1,7 +1,7 @@
 <p align="center">
   <img src="./assets/header.svg?v=8ee40ccb" width="100%" align="top">
-  <a href="https://g00ds0ul.github.io/G00dS0ul/"><img src="./assets/dungeon.svg?v=9fcf85fa" width="100%" align="top"></a>
-  <img src="./assets/inventory.svg?v=708d643d" width="100%" align="top">
+  <a href="https://g00ds0ul.github.io/G00dS0ul/"><img src="./assets/dungeon.svg?v=6d2c55e7" width="100%" align="top"></a>
+  <img src="./assets/inventory.svg?v=fc6a38da" width="100%" align="top">
 <!-- QUESTS:START -->
 <a href="https://github.com/G00dS0ul/G00DS0ULRPG_Engine"><img src="./assets/quest-1.svg?v=7a7dcdfc" width="50%" align="top" alt="G00DS0ULRPG_Engine"></a><a href="https://github.com/G00dS0ul/RogueGame-MonoGame"><img src="./assets/quest-2.svg?v=dfd67375" width="50%" align="top" alt="RogueGame-MonoGame"></a>
 <a href="https://github.com/G00dS0ul/G00DS0ULCHECKERS"><img src="./assets/quest-3.svg?v=ad38e978" width="50%" align="top" alt="G00DS0ULCHECKERS"></a><a href="https://github.com/G00dS0ul/Learning-Csharp"><img src="./assets/quest-4.svg?v=c95fcc28" width="50%" align="top" alt="Learning-Csharp"></a>
