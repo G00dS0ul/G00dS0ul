@@ -1,10 +1,10 @@
 <p align="center">
   <img src="./assets/header.svg?v=8ee40ccb" width="100%" align="top">
-  <a href="https://g00ds0ul.github.io/G00dS0ul/"><img src="./assets/dungeon.svg?v=b434bf73" width="100%" align="top"></a>
+  <a href="https://g00ds0ul.github.io/G00dS0ul/"><img src="./assets/dungeon.svg?v=b7bd0984" width="100%" align="top"></a>
   <img src="./assets/inventory.svg?v=1617b5b3" width="100%" align="top">
 <!-- QUESTS:START -->
-<a href="https://github.com/G00dS0ul/G00DS0ULRPG_Engine"><img src="./assets/quest-1.svg?v=7a7dcdfc" width="50%" align="top" alt="G00DS0ULRPG_Engine"></a><a href="https://github.com/G00dS0ul/RogueGame-MonoGame"><img src="./assets/quest-2.svg?v=dfd67375" width="50%" align="top" alt="RogueGame-MonoGame"></a>
-<a href="https://github.com/G00dS0ul/G00DS0ULCHECKERS"><img src="./assets/quest-3.svg?v=ad38e978" width="50%" align="top" alt="G00DS0ULCHECKERS"></a><a href="https://github.com/G00dS0ul/Learning-Csharp"><img src="./assets/quest-4.svg?v=c95fcc28" width="50%" align="top" alt="Learning-Csharp"></a>
+<a href="https://github.com/G00dS0ul/G00DS0ULRPG_Engine"><img src="./assets/quest-1.svg?v=93569c7f" width="50%" align="top" alt="G00DS0ULRPG_Engine"></a><a href="https://github.com/G00dS0ul/RogueGame-MonoGame"><img src="./assets/quest-2.svg?v=1dc12b67" width="50%" align="top" alt="RogueGame-MonoGame"></a>
+<a href="https://github.com/G00dS0ul/G00DS0ULCHECKERS"><img src="./assets/quest-3.svg?v=7a34f7c5" width="50%" align="top" alt="G00DS0ULCHECKERS"></a><a href="https://github.com/G00dS0ul/Learning-Csharp"><img src="./assets/quest-4.svg?v=f23d6a12" width="50%" align="top" alt="Learning-Csharp"></a>
 <a href="https://github.com/metacall/core"><img src="./assets/quest-5.svg?v=6779f5cf" width="50%" align="top" alt="core"></a><img src="./assets/quest-6.svg?v=8df4481a" width="50%" align="top" alt="Locked quest">
 <!-- QUESTS:END -->
   <img src="./assets/about.svg?v=c44e271e" width="100%" align="top">
